@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tx-001",
+    "date": "2026-04-01T09:00:00Z",
+    "description": "TechCorp Inc. Salary",
+    "amount": 4200.00,
+    "category": "Salary",
+    "type": "income"
+  },
+  {
+    "id": "tx-002",
+    "date": "2026-04-02T10:15:00Z",
+    "description": "Downtown Apartments",
+    "amount": 1400.00,
+    "category": "Housing",
+    "type": "expense"
+  },
+  {
+    "id": "tx-003",
+    "date": "2026-04-03T18:30:00Z",
+    "description": "Whole Foods Market",
+    "amount": 185.50,
+    "category": "Food & Dining",
+    "type": "expense"
+  },
+  {
+    "id": "tx-004",
+    "date": "2026-04-05T14:20:00Z",
+    "description": "Electric Bill",
+    "amount": 95.00,
+    "category": "Utilities",
+    "type": "expense"
+  },
+  {
+    "id": "tx-005",
+    "date": "2026-04-08T08:00:00Z",
+    "description": "Netflix Subscription",
+    "amount": 15.99,
+    "category": "Subscriptions",
+    "type": "expense"
+  },
+  {
+    "id": "tx-006",
+    "date": "2026-04-10T12:45:00Z",
+    "description": "Freelance Web Project",
+    "amount": 850.00,
+    "category": "Freelance",
+    "type": "income"
+  },
+  {
+    "id": "tx-007",
+    "date": "2026-04-12T19:00:00Z",
+    "description": "Uber Ride",
+    "amount": 24.50,
+    "category": "Transportation",
+    "type": "expense"
+  },
+  {
+    "id": "tx-008",
+    "date": "2026-04-15T13:00:00Z",
+    "description": "Local Coffee Shop",
+    "amount": 12.75,
+    "category": "Food & Dining",
+    "type": "expense"
+  },
+  {
+    "id": "tx-009",
+    "date": "2026-04-18T10:00:00Z",
+    "description": "Gym Membership",
+    "amount": 45.00,
+    "category": "Health & Fitness",
+    "type": "expense"
+  },
+  {
+    "id": "tx-010",
+    "date": "2026-04-20T16:30:00Z",
+    "description": "Amazon Purchase",
+    "amount": 112.30,
+    "category": "Shopping",
+    "type": "expense"
+  }
+]
