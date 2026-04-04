@@ -208,7 +208,7 @@ export default function Sidebar({ currentView, setCurrentView }) {
       )}
 
       {/* --- THE SIDEBAR --- */}
-      <aside className={`w-64 bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700 flex flex-col h-screen fixed top-0 left-0 z-50 transition-transform duration-300 ease-in-out ${
+      <aside className={`w-64 bg-white dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700 flex flex-col h-screen fixed top-0 left-0 z-50 transfrom transition-transform duration-600 ease-in-out will-change-transform ${
         isMobileOpen ? 'translate-x-0' : '-translate-x-full'
       } md:translate-x-0`}>
         
